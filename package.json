@@ -1,0 +1,16 @@
+{
+  "name": "delta-nutral",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "perp_delta_check.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "grammy": "^1.39.3"
+  }
+}
