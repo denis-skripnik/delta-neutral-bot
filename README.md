@@ -4,7 +4,7 @@ This script monitors two perp positions ("legs") across supported perp DEXes and
 
 It is designed to be UI-light: you can run it headless and get Telegram alerts only when action is needed.
 
-My support chat: [https://t.me/blind_dev_chat](t.me/blind_dev_chat)
+My support chat: [t.me/blind_dev_chat](https://t.me/blind_dev_chat)
 
 ## What it does
 
