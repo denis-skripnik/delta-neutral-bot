@@ -61,6 +61,7 @@ function renderStrategyMenu() {
     .text("maxHoldHours", "set:maxHoldHours")
     .row()
     .text("checkIntervalMin", "set:checkIntervalMin")
+    .text("allowTempUnbalancedMin", "set:allowTempUnbalancedMin")
     .row()
     .text("Back", "menu:back")
     .text("Settings", "menu:home");
@@ -117,6 +118,7 @@ function promptNumberText(key) {
     maxLossUsd: "Example: 20",
     maxHoldHours: "Example: 12",
     checkIntervalMin: "Example: 5",
+    allowTempUnbalancedMin: "Example: 60",
   };
   return [
     `Send a new value for "${key}" as a number.`,
